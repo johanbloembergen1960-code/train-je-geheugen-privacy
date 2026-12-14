@@ -1,8 +1,8 @@
 # Privacyverklaring – Train je geheugen (Windows)
 
-**Van toepassing op Windows Store-versies 1.0.4.0 tot en met 1.0.8.0.**
+**Van toepassing op Windows Store-versies 1.0.4.0 tot en met 1.0.9.0.**
 
-Laatst bijgewerkt: 12 december 2026. De aankoopfunctie hieronder is beschikbaar vanaf versie 1.0.7.0.
+Laatst bijgewerkt: 14 december 2026. De aankoopfunctie hieronder is beschikbaar vanaf versie 1.0.7.0.
 
 ## Verantwoordelijke en contact
 
@@ -30,9 +30,13 @@ De app wordt via de Microsoft Store aangeboden. Microsoft verwerkt gegevens voor
 
 Premium is een eenmalige aankoop via de Microsoft Store. De app vraagt de Store om productinformatie, de prijs en licentiegegevens van de Premium-add-on om kopen en het herstellen van eerdere aankopen mogelijk te maken. Dit gebeurt ook bij het starten, zonder dat je een aankoop doet. Bij een aankoop opent het betaalvenster van Microsoft. Microsoft verwerkt je betaling en de bijbehorende account- en bestelgegevens; de app vraagt niet om je kaart- of bankgegevens.
 
-De app gebruikt onder meer de productidentificatie en geldigheid van de Store-licentie om de premiumspellen te ontgrendelen. Versie 1.0.7.0 bewaart de vastgestelde toegang alleen in het geheugen van de lopende appsessie. Vanaf versie 1.0.8.0 bewaart de app de productidentificatie en het tijdstip van de laatste bevestigde licentiecontrole ook lokaal in de SQLite-instellingen. Hiermee kun je Premium maximaal 30 dagen na die controle offline gebruiken. De app probeert de licentie opnieuw te controleren bij het starten, terugkeren naar de app en openen van een premiumspel. Als de Store bevestigt dat de licentie ontbreekt, wist de app het opgeslagen controletijdstip. Windows en de Microsoft Store kunnen zelf licenties en andere gegevens lokaal bewaren. Spelscores worden niet door de app als onderdeel van de aankoop- of licentiecontrole naar Microsoft verzonden.
+De app gebruikt onder meer de productidentificatie en geldigheid van de Store-licentie om de premiumspellen te ontgrendelen. Versie 1.0.7.0 bewaart de vastgestelde toegang alleen in het geheugen van de lopende appsessie. Vanaf versie 1.0.8.0 bewaart de app de productidentificatie en het tijdstip van de laatste bevestigde licentiecontrole ook lokaal in de SQLite-instellingen. Hiermee kun je Premium maximaal 30 dagen na die controle zonder nieuwe bevestiging gebruiken. In versie 1.0.8.0 probeert de app de licentie opnieuw te controleren bij het starten, terugkeren naar de app en openen van een premiumspel. Vanaf versie 1.0.9.0 probeert de app de licentie bij het starten en tijdens gebruik automatisch te controleren, met tijdens gebruik ten minste 24 uur tussen automatische pogingen. Je kunt ook zelf een eerdere aankoop herstellen. Als de Store bevestigt dat de licentie ontbreekt, wist de app het opgeslagen controletijdstip. Windows en de Microsoft Store kunnen zelf licenties en andere gegevens lokaal bewaren. Spelscores worden niet door de app als onderdeel van de aankoop- of licentiecontrole naar Microsoft verzonden.
 
 Microsoft kan gegevens over je account, apparaat, aankopen en gebruik verwerken voor zijn Store-diensten. Hiervoor geldt de [Microsoft-privacyverklaring](https://privacy.microsoft.com/nl-nl/privacystatement).
+
+## Je privacyrechten
+
+Afhankelijk van de situatie heb je onder de AVG onder meer recht op inzage, verbetering of verwijdering van persoonsgegevens, beperking van de verwerking, bezwaar en overdraagbaarheid. Neem voor een verzoek contact op via het bovenstaande adres. Gegevens die alleen op je eigen apparaat staan, zijn niet op afstand voor ons toegankelijk. Je kunt ook een klacht indienen bij de [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl/).
 
 ## Hosting van deze privacyverklaring
 
